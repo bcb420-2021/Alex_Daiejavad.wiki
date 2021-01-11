@@ -10,7 +10,7 @@ For the set-up...
 4. I skipped the [general course prep](https://bcb420-2021.github.io/General_course_prep/index.html) because I had already gone through them for BCH441
 
 5. For R basics, I am going through the courses offered on DataCamp. They have accompanying exercises that reinforce my understanding
-* BUT I do need to become accustomed to Docker (I am not sure what that even is)
+** BUT I do need to become accustomed to Docker (I am not sure what that even is)
 
 6. I had also gone through many of the [bioinfo basics](https://bcb420-2021.github.io/Bioinfo_Basics/) in BCH441, so I skipped those as well. I think the only one I didn't get to is GEO2R which I will take a look at soon
 
