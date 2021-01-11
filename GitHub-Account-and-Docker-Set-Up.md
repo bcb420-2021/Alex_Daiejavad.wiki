@@ -27,6 +27,7 @@ For the set-up...
 
 5. I opened PowerShell, then copied the following, using [this](https://bcb420-2021.github.io/R_basics/r-install.html#r_docker) as a guide:
 `cd C:\Users\peree\Documents\BCB420`
+
 `docker run -e PASSWORD=changeit --rm -v ${PWD}:/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2021`
 
 6. I can see the container running in Docker Desktop, so I believe I'm done
